@@ -63,6 +63,7 @@ systemctl status pi-fan-control.service
 - [ ] Add a way to stop/restart the HDDs as Radxa do it in their repo
 - [ ] Stop/Restart HDDs as the Pi goes to sleep
 - [ ] Stop/Restart HDDs after some time with no activity
+- [x] Keep network from cutting-off during long transfers. See [wifi-cutting-off.md](documentation/wifi-cutting-off.md)
 
 
 ## Interesting links
